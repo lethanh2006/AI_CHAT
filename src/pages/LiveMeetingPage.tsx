@@ -24,7 +24,6 @@ import { useMeetingStore } from '@/store/meetingStore'
 
 const API_URL =
   import.meta.env.VITE_API_URL ||
-  import.meta.env.NEXT_PUBLIC_API_URL ||
   'https://api-hackathon.dangpham.id.vn'
 
 export default function LiveMeetingPage() {
